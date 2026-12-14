@@ -23,7 +23,7 @@ Professional portfolio showcasing selected projects in data analytics, artificia
 
 ## 🔗 Professional Links
 
-- [LinkedIn](https://www.linkedin.com/)
+- [LinkedIn](https://www.linkedin.com/in/elizadunphy/)
 - [GitHub](https://github.com/elizadunphy)
 
 ---
