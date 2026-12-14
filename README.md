@@ -4,7 +4,11 @@
 
 Professional portfolio showcasing selected projects in data analytics, artificial intelligence, business systems and operational coordination.
 
-## Areas of Interest
+## 🌐 Professional Portfolio
+
+[Visit my professional portfolio](https://elizadunphy.github.io/)
+
+## 📊 Areas of Interest
 
 - Data Analytics and Visualisation
 - Artificial Intelligence and Machine Learning
@@ -12,11 +16,16 @@ Professional portfolio showcasing selected projects in data analytics, artificia
 - Programme and Operational Coordination
 - Business Systems and Process Improvement
 
-## Qualifications
+## 🎓 Education & Qualifications
 
 - Postgraduate Diploma in Big Data Analytics & AI — ATU (Currently Studying)
 - BSc in Applied Data Technologies — ATU (Distinction)
 
-## Portfolio
+## 🔗 Professional Links
 
-[Visit my professional portfolio](https://elizadunphy.github.io/)
+- [LinkedIn](https://www.linkedin.com/)
+- [GitHub](https://github.com/elizadunphy)
+
+---
+
+© 2026 Elizabeth Dunphy
