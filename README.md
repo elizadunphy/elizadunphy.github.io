@@ -20,7 +20,7 @@ Professional portfolio showcasing selected projects in data analytics, artificia
 
 - Postgraduate Diploma in Big Data Analytics & AI — ATU (Currently Studying)
 - BSc in Applied Data Technologies — Atlantic Technological University (Distinction)
-- Advanced Certificate in Legal Studies - AI Law & Data Protect Law - Law Society of Ireland (Distinction)
+- Advanced Certificate in Legal Studies — AI Law & Data Protect Law - Law Society of Ireland (Distinction)
 
 ## 🔗 Professional Links
 
